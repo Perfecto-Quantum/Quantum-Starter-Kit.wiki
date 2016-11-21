@@ -17,4 +17,4 @@
     * [Java samples](https://github.com/PerfectoCode/Quantum/blob/master/BDDSample/src/test/java/com/perfectomobile/quantum/java/tests)
  * [Viewing test execution results](Viewing-test-execution-results)
 
- * [Versions Plan](https://github.com/Project-Quantum/Quantum-Starter-Kit/wiki/Versions-Plan)
+* [Versions Plan](https://github.com/Project-Quantum/Quantum-Starter-Kit/wiki/Versions-Plan)
