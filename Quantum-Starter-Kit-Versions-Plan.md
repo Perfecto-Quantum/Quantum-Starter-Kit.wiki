@@ -1,6 +1,6 @@
-# Quantum-Starter-Kit Versions Plan
+## Next Version - Version 2.0
 
-## Version 2.0 Main Goals:
+###  Main Goals:
 
 1)Stabilize framework current supported functionality:
     1.1)Verify all current feature are working correctly
