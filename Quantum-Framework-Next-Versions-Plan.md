@@ -29,7 +29,7 @@ Stabilize framework current supported functionality:
 4. Support UI Timers
 5. Automate Object Repository Creation
 
-## Version 3.3
+## Version 2.3
 
 ### Main Goals:
 
