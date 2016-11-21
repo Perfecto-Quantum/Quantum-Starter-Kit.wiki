@@ -17,4 +17,8 @@
   * Simple native example with data driven
   Native examples should work both on android and ios.
 
+4. Make sure Quantum-Starter-Kit project structure is clear, redundant files (redundant scenarios, object repositories, etc) are removed.
+
+
+
 
