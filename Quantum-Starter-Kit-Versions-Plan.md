@@ -21,6 +21,7 @@
 4. Make sure Quantum-Starter-Kit project structure is clear, redundant files (redundant scenarios, object repositories, etc) are removed.
 
 
+
 ## Version 2.1
 
 ###  Main Goals:
