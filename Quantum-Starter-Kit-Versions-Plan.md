@@ -3,7 +3,7 @@
 ###  Main Goals:
 
 1. Stabilize framework current supported functionality:
-  * Verify all current feature are working correctly
+  * Verify all current features are working correctly
   * Verify framework both on IntelliJ and Eclipse
 
 2. Documentation:
