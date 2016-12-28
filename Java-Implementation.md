@@ -56,19 +56,11 @@ The test class should be created in the _src/test/java/com/perfectomobile/quantu
 :information_source: To be able to use operations such as click() and sendText("text") in your test, include the statement: `import static com.qmetry.qaf.automation.step.CommonStep.*;`.
 
 
-### Test general structure
-
-The test class should extend the _JavaTestsRunner_ class. For example:
-
-`public class CommunityDataDrivenExampleTest extends JavaTestsRunner {...}`
-
 ### Import statements
 
 The following import statements should be included in your test class file:
 
 ```
-import com.perfectomobile.quantum.runners.JavaTestsRunner;
-
 import com.perfectomobile.quantum.steps.PerfectoApplicationSteps;
 import com.perfectomobile.quantum.utils.DeviceUtils;
 import com.perfectomobile.quantum.utils.ApplicationUtils;
