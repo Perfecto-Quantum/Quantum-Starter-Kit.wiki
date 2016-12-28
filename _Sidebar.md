@@ -14,7 +14,7 @@
  * Java
     * [Implementation](Java-Implementation)
       * [Utility methods](Java Utility classes)
-    * [Java samples](https://github.com/PerfectoCode/Quantum/blob/master/BDDSample/src/test/java/com/perfectomobile/quantum/java/tests)
+    * Java samples
  * [Viewing test execution results](Viewing-test-execution-results)
 
 * [Versions Plan](https://github.com/Project-Quantum/Quantum-Starter-Kit/wiki/Versions-Plan)
