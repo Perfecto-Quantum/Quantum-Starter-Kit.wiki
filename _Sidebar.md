@@ -1,6 +1,6 @@
 * [Quantum](Home)
  * [Getting Started](https://github.com/Project-Quantum/Quantum-Starter-Kit)
- * [Project Layout](Project Layout)
+ * [Project Layout](https://github.com/Project-Quantum/Quantum-Starter-Kit#project-directory-structure)
  * Configuration and setup 
     * [Application Properties](The application.properties file)
     * [Connection Properties](The connection.properties file)
