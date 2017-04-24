@@ -13,7 +13,7 @@
     * [BDD samples](https://github.com/PerfectoCode/Quantum/tree/master/BDDSample/src/test/java/com/perfectomobile/quantum/features)
  * Java
     * [Implementation](Java-Implementation)
-      * [Utility methods](Java Utility classes)
+    * [Utility Utility Classes](https://github.com/Project-Quantum/Quantum-Starter-Kit/wiki/Java-Utility-Classes)
     * Java samples
  * [Viewing test execution results](Viewing-test-execution-results)
 
