@@ -17,10 +17,10 @@ The sample opens device browser at Google, searches for Perfecto Mobile, enters 
 ## Phase II - Parallel execution
 To run all samples in parallel, you need to configure the _TestNG.xml_ file, which is located under the _src/test/resources/config/_ folder.
 
-1.      For each of the test suites (enclosed within <test>...</test>), set the _enabled_ property value to _true_.
-2.      In the _CommunityExample_ file, replace the USERNAME and PASSWORD with a Perfecto Community account's credentials.
-3.      In the _testData.json_ (under the _resources/data_ folder) file, insert credentials for two Perfecto Community accounts.
-4.      Run your test in the same manner as before.
+1. For each of the test suites (enclosed within <test>...</test>), set the _enabled_ property value to _true_.
+2. In the _CommunityExample_ file, replace the USERNAME and PASSWORD with a Perfecto Community account's credentials.
+3. In the _testData.json_ (under the _resources/data_ folder) file, insert credentials for two Perfecto Community accounts.
+4. Run your test in the same manner as before.
 
 This results in running 2 additional samples, both logging into Perfecto Community and searching for "Appium"; one uses hard coded credentials, and the other retrieves them from an external input file.
 
