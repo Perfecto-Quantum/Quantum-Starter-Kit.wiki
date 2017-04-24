@@ -1,5 +1,5 @@
 * [Quantum](Home)
- * [Getting Started](Getting Started)
+ * [Getting Started](https://github.com/Project-Quantum/Quantum-Starter-Kit)
  * [Project Layout](Project Layout)
  * Configuration and setup 
     * [Application Properties](The application.properties file)
