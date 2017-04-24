@@ -14,7 +14,6 @@
  * Java
     * [Implementation](Java-Implementation)
     * [Utility Utility Classes](https://github.com/Project-Quantum/Quantum-Starter-Kit/wiki/Java-Utility-Classes)
-    * Java samples
  * [Viewing test execution results](Viewing-test-execution-results)
 
 * [Versions Plan](https://github.com/Project-Quantum/Quantum-Starter-Kit/wiki/Versions-Plan)
