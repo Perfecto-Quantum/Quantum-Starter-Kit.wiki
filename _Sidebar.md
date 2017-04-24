@@ -3,7 +3,7 @@
  * [Project Layout](https://github.com/Project-Quantum/Quantum-Starter-Kit#project-directory-structure)
  * Configuration and setup 
     * [Application Properties](https://github.com/Project-Quantum/Quantum-Starter-Kit/wiki/The-application.properties-file)
-    * [Connection Properties](The connection.properties file)
+    * [Connection Properties](https://github.com/Project-Quantum/Quantum-Starter-Kit/wiki/The-connection.properties-file)
     * [TestNG Configuration](Quantum TestNG File)
     * [Object Repository](Object Repository)
     * [Perfecto predefined steps](Perfecto predefined steps)
