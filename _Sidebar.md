@@ -4,7 +4,7 @@
  * Configuration and setup 
     * [Application Properties](https://github.com/Project-Quantum/Quantum-Starter-Kit/wiki/The-application.properties-file)
     * [Connection Properties](https://github.com/Project-Quantum/Quantum-Starter-Kit/wiki/The-connection.properties-file)
-    * [TestNG Configuration](Quantum TestNG File)
+    * [TestNG Configuration](https://github.com/Project-Quantum/Quantum-Starter-Kit/wiki/Quantum-TestNG-file)
     * [Object Repository](Object Repository)
     * [Perfecto predefined steps](Perfecto predefined steps)
     * [Creating new steps](Creating customized steps)
