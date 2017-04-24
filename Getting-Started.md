@@ -9,9 +9,8 @@ This procedure leads you through the Quantum framework in phases:
 In this phase, you'll run a single Quantum sample. As you continue to the next phases, you'll learn how to add more tests/scenarios to your test execution.
 The samples are located under the src/test/java/com.perfectomobile.quantum/features/ folder.
 
-1.      Download the [Quantum git project](https://github.com/PerfectoCode/Quantum).<br>
-Note the instructions in the project README file.
-2.      Run your test.
+1. Download [Quantum git project](https://github.com/Project-Quantum/Quantum-Starter-Kit).
+2. Run your test.
 
 The sample opens device browser at Google, searches for Perfecto Mobile, enters the site, and searches for Perfecto Object Spy.
 
