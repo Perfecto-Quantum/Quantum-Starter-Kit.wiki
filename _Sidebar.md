@@ -7,7 +7,7 @@
     * [TestNG Configuration](https://github.com/Project-Quantum/Quantum-Starter-Kit/wiki/Quantum-TestNG-file)
     * [Object Repository](https://github.com/Project-Quantum/Quantum-Starter-Kit/wiki/Object-Repository)
     * [Perfecto predefined steps](https://github.com/Project-Quantum/Quantum-Starter-Kit/wiki/Perfecto-predefined-steps)
-    * [Creating new steps](Creating customized steps)
+    * [Creating new steps](https://github.com/Project-Quantum/Quantum-Starter-Kit/wiki/Creating-customized-steps)
  * BDD
     * [Implementation](BDD-Implementation)
     * [BDD samples](https://github.com/PerfectoCode/Quantum/tree/master/BDDSample/src/test/java/com/perfectomobile/quantum/features)
