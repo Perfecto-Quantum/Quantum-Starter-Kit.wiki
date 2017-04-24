@@ -7,5 +7,5 @@ To answer both user types, Perfecto created **Quantum**, a framework enabling:
 * **Test creation** - BDD for easy-to-use English phrased steps and [application objects](Object Repository), and for Java-skilled users, a more simple to use environment.
 * **Result analysis** - [Perfecto Reporting](https://github.com/PerfectoCode/Samples/wiki/Reporting) incorporated into the test for analysis of test execution, with no intervention required by the test writer.
 
-Read [[here|Getting Started]] for a basic Perfecto-flavored procedure to get Quantum up and running on the community samples provided by Perfecto.
+Read [here](https://github.com/Project-Quantum/Quantum-Starter-Kit) for a basic Perfecto-flavored procedure to get Quantum up and running on the community samples provided by Perfecto.
 
