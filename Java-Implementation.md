@@ -5,7 +5,7 @@ Familiarize yourself with the [project structure](Project Layout) and use the fo
 
 To write your test:
 
-1.	Download the sample project from the [Perfecto Git Repository](https://github.com/PerfectoCode/Quantum) and save to your project folder.
+1.	Download the sample project from the [Perfecto Git Repository](https://github.com/Project-Quantum/Quantum-Starter-Kit) and save to your project folder.
 
 2.	Import the project as a Maven project into [Eclipse](Java Implementation#in-eclipse) or [IntelliJ](Java Implementation#in-intellij).
 
@@ -14,7 +14,7 @@ To write your test:
 4.	Create a new test class that extends the **_JavaTestsRunner_** class. This provides the support for all extensions needed to run the Quantum environment.<br>
 The test class should be created in the _src/test/java/com/perfectomobile/quantum/java_ folder.
 
-5.	Use one of the [sample files](https://github.com/PerfectoCode/Quantum/tree/master/BDDSample/src/test/java/com/perfectomobile/quantum/java/tests) as a template for your test file. Edit the file, deleting the existing code but preserving the header information, and add your test scenario code.
+5.	Use one of the [sample files](https://github.com/Project-Quantum/Quantum-Starter-Kit/tree/master/src/main/resources/scenarios) as a template for your test file. Edit the file, deleting the existing code but preserving the header information, and add your test scenario code.
 
 6.	[Write your test](Java Implementation#writing-the-test) by creating scenarios using either:
 
