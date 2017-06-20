@@ -61,9 +61,9 @@ The test class should be created in the _src/test/java/com/perfectomobile/quantu
 The following import statements should be included in your test class file:
 
 ```
-import com.perfectomobile.quantum.steps.PerfectoApplicationSteps;
-import com.perfectomobile.quantum.utils.DeviceUtils;
-import com.perfectomobile.quantum.utils.ApplicationUtils;
+import com.quantum.steps.PerfectoApplicationSteps;
+import com.quantum.utils.DeviceUtils;
+import com.quantum.utils.AppiumUtils;
 
 import com.qmetry.qaf.automation.testng.dataprovider.QAFDataProvider;
 import com.qmetry.qaf.automation.ui.webdriver.QAFExtendedWebDriver;
