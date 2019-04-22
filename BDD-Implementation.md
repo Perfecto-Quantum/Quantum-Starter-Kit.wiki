@@ -124,7 +124,7 @@ There are two ways to set values to your fields:
 * Insert the data as hard-coded into your test code
 * Use QAF Data-Driven mode, in which values are set into an external data file (such as an Excel sheet), with the first row defining the column names.
 
-Look in these [[BDD samples|https://github.com/PerfectoCode/Quantum/tree/master/BDDSample/src/test/java/com/perfectomobile/quantum/features]] to understand how two use these two modes. Be sure to first read their README file.
+Look in this document [[BDD|https://qmetry.github.io/qaf/latest/scenario.html]] to understand how two use these two modes. 
 
 ### Using tags in your tests
 You can use tags to mark certain tests or test scenarios combinations to execute as a complex, e.g. for regression tests.
